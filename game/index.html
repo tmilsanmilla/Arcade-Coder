@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NULL ARCADE</title>
+<style>
+  :root{--bg:#0b0716;--panel:#171030;--ink:#e8e4ff;--cyan:#4de8ff;--magenta:#ff4dd2;--gold:#ffd24d;--green:#7dff8a}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    min-height:100vh;background:radial-gradient(ellipse at 50% 20%,#150e2e 0%,var(--bg) 70%);
+    color:var(--ink);font-family:"Courier New",monospace;
+    display:flex;flex-direction:column;align-items:center;padding:60px 20px;
+  }
+  body::after{content:"";position:fixed;inset:0;pointer-events:none;
+    background:repeating-linear-gradient(0deg,rgba(0,0,0,.12) 0 1px,transparent 1px 3px)}
+  h1{font-size:56px;letter-spacing:16px;color:var(--cyan);
+    text-shadow:0 0 24px rgba(77,232,255,.7),4px 4px 0 var(--magenta);margin-bottom:8px;text-align:center}
+  .sub{color:#9a8fd0;letter-spacing:5px;font-size:13px;margin-bottom:50px}
+  .grid{display:flex;flex-wrap:wrap;gap:24px;justify-content:center;max-width:900px}
+  .cab{
+    width:250px;padding:26px 20px;background:var(--panel);border:1px solid #3b2c73;
+    text-decoration:none;color:var(--ink);transition:all .15s;position:relative;overflow:hidden;
+  }
+  .cab:hover,.cab:focus-visible{transform:translateY(-6px);outline:none}
+  .cab .art{font-size:44px;text-align:center;margin-bottom:16px;filter:drop-shadow(0 0 12px currentColor)}
+  .cab .nm{font-size:17px;letter-spacing:3px;margin-bottom:8px;text-align:center}
+  .cab .ds{font-size:11px;color:#9a8fd0;line-height:1.6;text-align:center;min-height:36px}
+  .cab .play{display:block;text-align:center;margin-top:16px;font-size:12px;letter-spacing:3px;
+    border:1px solid currentColor;padding:8px}
+  .cab.c1{color:var(--cyan)}   .cab.c1:hover{border-color:var(--cyan);box-shadow:0 12px 40px rgba(77,232,255,.25)}
+  .cab.c2{color:var(--green)}  .cab.c2:hover{border-color:var(--green);box-shadow:0 12px 40px rgba(125,255,138,.25)}
+  .cab.c3{color:var(--gold)}   .cab.c3:hover{border-color:var(--gold);box-shadow:0 12px 40px rgba(255,210,77,.25)}
+  .cab.soon{opacity:.45;pointer-events:none}
+  .foot{margin-top:60px;color:#5a4f8a;font-size:11px;letter-spacing:3px}
+  @media (prefers-reduced-motion:reduce){.cab{transition:none}}
+</style>
+</head>
+<body>
+  <h1>NULL ARCADE</h1>
+  <div class="sub">INSERT COIN · CHOOSE YOUR MACHINE</div>
+  <div class="grid">
+    <a class="cab c1" href="boss_rush.html">
+      <div class="art">▲</div>
+      <div class="nm">BOSS RUSH</div>
+      <div class="ds">Five guardians. One ship. Dash through bullet hell and upgrade between kills.</div>
+      <span class="play">▶ PLAY</span>
+    </a>
+    <a class="cab c2" href="snake.html">
+      <div class="art">◆◆◆</div>
+      <div class="nm">NEON SNAKE</div>
+      <div class="ds">Eat. Grow. Don't bite yourself. Speed climbs with every pellet.</div>
+      <span class="play">▶ PLAY</span>
+    </a>
+    <a class="cab c3" href="breakout.html">
+      <div class="art">▬</div>
+      <div class="nm">BREAKOUT-77</div>
+      <div class="ds">Smash the wall. Ball speeds up. Three lives, no mercy.</div>
+      <span class="play">▶ PLAY</span>
+    </a>
+  </div>
+  <div class="foot">NULL SECTOR ENTERTAINMENT SYSTEM · EST. 2026</div>
+</body>
+</html>
